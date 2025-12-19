@@ -1,0 +1,11 @@
+﻿@model Agency.ASP.Models.Destination.ModelDestinationCreate
+
+@using (Html.BeginForm("Create", "Destination", FormMethod.Post, new { id = "register-form", @class = "register-form" }))
+{
+    @Html.AntiForgeryToken();
+
+    <tr>
+        <td></td>
+        <td><input asp-for="Country" type="text" /></td>
+    </tr>
+}

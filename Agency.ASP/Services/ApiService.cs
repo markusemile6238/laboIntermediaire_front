@@ -1,4 +1,5 @@
 ﻿
+using Microsoft.AspNetCore.Http.HttpResults;
 using System.Net.Http.Headers;
 
 namespace Agency.ASP.Services
@@ -37,9 +38,22 @@ namespace Agency.ASP.Services
 
         public async Task<T> GetAsync<T>(string endpoint)
         {
+
             var response = await _httpClient.GetAsync(endpoint);
             response.EnsureSuccessStatusCode();
             return await response.Content.ReadFromJsonAsync<T>();
+
+        }
+
+
+
+        public async Task<T> GetByIdAsync<T>(string endpoint, int id)
+        {          
+
+                var response = await _httpClient.GetAsync($"{endpoint}/{id}");
+                response.EnsureSuccessStatusCode();
+                return await response.Content.ReadFromJsonAsync<T>();         
+            
         }
 
         public async Task<TResponse> PostAsync<TRequest, TResponse>(string endpoint, TRequest data)

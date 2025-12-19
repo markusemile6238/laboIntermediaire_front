@@ -1,4 +1,5 @@
-﻿using System.Text.Json.Serialization;
+﻿using System.ComponentModel.DataAnnotations;
+using System.Text.Json.Serialization;
 
 namespace Agency.ASP.Models.Destination
 {
@@ -9,7 +10,15 @@ namespace Agency.ASP.Models.Destination
         public string City { get; set; }
         public string Description { get; set; }
         public int ActivityCount { get; set; }
-        public DateTime CreateAt { get; set; }
-        public DateTime UpdateAt { get; set; }
+        public string? ImageUrl { get; set; }
+
+        [DisplayFormat(DataFormatString = "{0:dd/MM/yyyy}")]
+        public DateTime CreatedAt { get; set; }
+        [DisplayFormat(DataFormatString = "{0:dd/MM/yyyy}")]
+        public DateTime? UpdatedAt { get; set; }
+
+
+
+
     }
 }
