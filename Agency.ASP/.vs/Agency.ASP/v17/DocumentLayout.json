@@ -1,70 +1,114 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\",
+  "WorkspaceRootPath": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\views\\destination\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:views\\destination\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\models\\activitymodel\\modelactivitycreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:models\\activitymodel\\modelactivitycreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\models\\destination\\modeldestinationdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:models\\destination\\modeldestinationdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\views\\destination\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:views\\destination\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\controllers\\destinationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:controllers\\destinationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\services\\destination\\idestinationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:services\\destination\\idestinationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\services\\destination\\destinationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:services\\destination\\destinationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\models\\destination\\modeldestinationlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\models\\destination\\modeldestinationlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:models\\destination\\modeldestinationlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\services\\activities\\iactivitiesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:services\\activities\\iactivitiesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\services\\iapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:services\\iapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\services\\activities\\activitiesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:services\\activities\\activitiesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\models\\activitymodel\\modelactivitydetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:models\\activitymodel\\modelactivitydetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\controllers\\destinationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:controllers\\destinationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\models\\destination\\modeldestinationcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\controllers\\activitiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:controllers\\activitiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\views\\activities\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:views\\activities\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\views\\destination\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:views\\destination\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\models\\destination\\modeldestinationcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:models\\destination\\modeldestinationcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\views\\destination\\index.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:views\\destination\\index.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\services\\destination\\destinationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:services\\destination\\destinationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\views\\destination\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:views\\destination\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\models\\destination\\modeldestinationlistwithadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:models\\destination\\modeldestinationlistwithadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\views\\destination\\_create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\services\\destination\\idestinationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:services\\destination\\idestinationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\services\\iapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:services\\iapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\helper\\apierrorhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:helper\\apierrorhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\views\\destination\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:views\\destination\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\views\\destination\\_create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:views\\destination\\_create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\formations\\technofutur\\labo\\intermediaire\\labointermediaire_front\\agency.asp\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\views\\destination\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:views\\destination\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\helper\\apiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:helper\\apiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\models\\destination\\modeldestinationdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:models\\destination\\modeldestinationdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\models\\activitymodel\\modelactivitydetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:models\\activitymodel\\modelactivitydetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\views\\destination\\index.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:views\\destination\\index.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|c:\\users\\e.markus\\source\\repos\\labos\\labointermediaire_front\\agency.asp\\models\\destination\\modeldestinationlistwithadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9129932-5E87-4DBC-AC3D-8BB218DED34E}|Agency.ASP.csproj|solutionrelative:models\\destination\\modeldestinationlistwithadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -86,141 +130,180 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ModelActivityDetails.cs",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Models\\ActivityModel\\ModelActivityDetails.cs",
-              "RelativeDocumentMoniker": "Models\\ActivityModel\\ModelActivityDetails.cs",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Models\\ActivityModel\\ModelActivityDetails.cs",
-              "RelativeToolTip": "Models\\ActivityModel\\ModelActivityDetails.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "ActivitiesService.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Services\\Activities\\ActivitiesService.cs",
+              "RelativeDocumentMoniker": "Services\\Activities\\ActivitiesService.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Services\\Activities\\ActivitiesService.cs",
+              "RelativeToolTip": "Services\\Activities\\ActivitiesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T23:25:39.241Z",
+              "WhenOpened": "2025-12-19T14:58:46.449Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\Details.cshtml",
-              "RelativeDocumentMoniker": "Views\\Destination\\Details.cshtml",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\Details.cshtml",
-              "RelativeToolTip": "Views\\Destination\\Details.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-18T23:22:29.254Z",
+              "Title": "ModelActivityCreate.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\ActivityModel\\ModelActivityCreate.cs",
+              "RelativeDocumentMoniker": "Models\\ActivityModel\\ModelActivityCreate.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\ActivityModel\\ModelActivityCreate.cs",
+              "RelativeToolTip": "Models\\ActivityModel\\ModelActivityCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:35:58.338Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
+              "Title": "IActivitiesService.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Services\\Activities\\IActivitiesService.cs",
+              "RelativeDocumentMoniker": "Services\\Activities\\IActivitiesService.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Services\\Activities\\IActivitiesService.cs",
+              "RelativeToolTip": "Services\\Activities\\IActivitiesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:34:55.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T14:31:35.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\activities\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\activities\\Index.cshtml",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\activities\\Index.cshtml",
+              "RelativeToolTip": "Views\\activities\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T14:30:43.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "DestinationController.cs",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Controllers\\DestinationController.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Controllers\\DestinationController.cs",
               "RelativeDocumentMoniker": "Controllers\\DestinationController.cs",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Controllers\\DestinationController.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Controllers\\DestinationController.cs",
               "RelativeToolTip": "Controllers\\DestinationController.cs",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAgwG8AAABGAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-18T21:09:21.895Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IDestinationService.cs",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Services\\Destination\\IDestinationService.cs",
-              "RelativeDocumentMoniker": "Services\\Destination\\IDestinationService.cs",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Services\\Destination\\IDestinationService.cs",
-              "RelativeToolTip": "Services\\Destination\\IDestinationService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T21:00:31.703Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "DestinationService.cs",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Services\\Destination\\DestinationService.cs",
-              "RelativeDocumentMoniker": "Services\\Destination\\DestinationService.cs",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Services\\Destination\\DestinationService.cs",
-              "RelativeToolTip": "Services\\Destination\\DestinationService.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwBsAAABPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T21:00:23.947Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "ModelDestinationList.cs",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationList.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationList.cs",
               "RelativeDocumentMoniker": "Models\\Destination\\ModelDestinationList.cs",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationList.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationList.cs",
               "RelativeToolTip": "Models\\Destination\\ModelDestinationList.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-18T21:01:49.703Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Destination\\Index.cshtml",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\Index.cshtml",
-              "RelativeToolTip": "Views\\Destination\\Index.cshtml",
-              "ViewState": "AgIAADMAAAAAAAAAAAAAABwAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-18T22:42:26.158Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ModelDestinationDetails.cs",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationDetails.cs",
-              "RelativeDocumentMoniker": "Models\\Destination\\ModelDestinationDetails.cs",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationDetails.cs",
-              "RelativeToolTip": "Models\\Destination\\ModelDestinationDetails.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAkAAAAoAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "ActivitiesController.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Controllers\\ActivitiesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ActivitiesController.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Controllers\\ActivitiesController.cs",
+              "RelativeToolTip": "Controllers\\ActivitiesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T23:24:26.25Z",
+              "WhenOpened": "2025-12-19T14:32:37.615Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 16,
               "Title": "IApiService.cs",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Services\\IApiService.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Services\\IApiService.cs",
               "RelativeDocumentMoniker": "Services\\IApiService.cs",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Services\\IApiService.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Services\\IApiService.cs",
               "RelativeToolTip": "Services\\IApiService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-18T23:31:46.948Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "ApiService.cs",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Services\\ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Services\\ApiService.cs",
               "RelativeDocumentMoniker": "Services\\ApiService.cs",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Services\\ApiService.cs",
               "RelativeToolTip": "Services\\ApiService.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAowC4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwEYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-18T23:35:18.068Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
+              "Title": "IDestinationService.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Services\\Destination\\IDestinationService.cs",
+              "RelativeDocumentMoniker": "Services\\Destination\\IDestinationService.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Services\\Destination\\IDestinationService.cs",
+              "RelativeToolTip": "Services\\Destination\\IDestinationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T21:00:31.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T11:58:09.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T12:39:40.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "ModelDestinationCreate.cs",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationCreate.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationCreate.cs",
               "RelativeDocumentMoniker": "Models\\Destination\\ModelDestinationCreate.cs",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationCreate.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationCreate.cs",
               "RelativeToolTip": "Models\\Destination\\ModelDestinationCreate.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -229,24 +312,152 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Destination\\Index.cshtml",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\Index.cshtml",
+              "RelativeToolTip": "Views\\Destination\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T22:42:26.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DestinationService.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Services\\Destination\\DestinationService.cs",
+              "RelativeDocumentMoniker": "Services\\Destination\\DestinationService.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Services\\Destination\\DestinationService.cs",
+              "RelativeToolTip": "Services\\Destination\\DestinationService.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAADgv3IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T21:00:23.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-19T13:47:48.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Models\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\ApiResponse.cs",
+              "RelativeToolTip": "Models\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T21:00:15.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Destination\\Details.cshtml",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\Details.cshtml",
+              "RelativeToolTip": "Views\\Destination\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T23:22:29.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
               "Title": "_Create.cshtml",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\_Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\_Create.cshtml",
               "RelativeDocumentMoniker": "Views\\Destination\\_Create.cshtml",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\_Create.cshtml",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\_Create.cshtml",
               "RelativeToolTip": "Views\\Destination\\_Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-12-18T22:18:54.588Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 21,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\List.cshtml",
+              "RelativeDocumentMoniker": "Views\\Destination\\List.cshtml",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\List.cshtml",
+              "RelativeToolTip": "Views\\Destination\\List.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T21:00:41.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApiErrorHandler.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Helper\\ApiErrorHandler.cs",
+              "RelativeDocumentMoniker": "Helper\\ApiErrorHandler.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Helper\\ApiErrorHandler.cs",
+              "RelativeToolTip": "Helper\\ApiErrorHandler.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T12:06:44.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ApiException.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Helper\\ApiException.cs",
+              "RelativeDocumentMoniker": "Helper\\ApiException.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Helper\\ApiException.cs",
+              "RelativeToolTip": "Helper\\ApiException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T12:13:46.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ModelDestinationDetails.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationDetails.cs",
+              "RelativeDocumentMoniker": "Models\\Destination\\ModelDestinationDetails.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationDetails.cs",
+              "RelativeToolTip": "Models\\Destination\\ModelDestinationDetails.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T23:24:26.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ModelActivityDetails.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\ActivityModel\\ModelActivityDetails.cs",
+              "RelativeDocumentMoniker": "Models\\ActivityModel\\ModelActivityDetails.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\ActivityModel\\ModelActivityDetails.cs",
+              "RelativeToolTip": "Models\\ActivityModel\\ModelActivityDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T23:25:39.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
               "Title": "ModelDestinationListWithAdd.cs",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationListWithAdd.cs",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationListWithAdd.cs",
               "RelativeDocumentMoniker": "Models\\Destination\\ModelDestinationListWithAdd.cs",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationListWithAdd.cs",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Models\\Destination\\ModelDestinationListWithAdd.cs",
               "RelativeToolTip": "Models\\Destination\\ModelDestinationListWithAdd.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -255,42 +466,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 25,
               "Title": "Index.cshtml.css",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\Index.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\Index.cshtml.css",
               "RelativeDocumentMoniker": "Views\\Destination\\Index.cshtml.css",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\Index.cshtml.css",
+              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\LABOS\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\Index.cshtml.css",
               "RelativeToolTip": "Views\\Destination\\Index.cshtml.css",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-12-18T23:11:23.052Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "List.cshtml",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\List.cshtml",
-              "RelativeDocumentMoniker": "Views\\Destination\\List.cshtml",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Views\\Destination\\List.cshtml",
-              "RelativeToolTip": "Views\\Destination\\List.cshtml",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAAEYAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-18T21:00:41.407Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "ApiResponse.cs",
-              "DocumentMoniker": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Models\\ApiResponse.cs",
-              "RelativeDocumentMoniker": "Models\\ApiResponse.cs",
-              "ToolTip": "C:\\formations\\technofutur\\LABO\\INTERMEDIAIRE\\laboIntermediaire_front\\Agency.ASP\\Models\\ApiResponse.cs",
-              "RelativeToolTip": "Models\\ApiResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T21:00:15.111Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-18T23:11:23.052Z"
             }
           ]
         },
